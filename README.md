@@ -16,7 +16,7 @@ My work code is private; these are the systems I built there.
 ## Projects
 
 - **[loglet](https://github.com/Devansh-1007/loglet):** Kafka-style message broker in dependency-free Java. Segmented append-only log, sparse offset index, CRC32C crash recovery, single-threaded NIO event loop, zero-copy reads. 720K records/s produce, 1.01M/s consume, 21 tests.
-- **[CertifyAI](https://github.com/Devansh-1007/Certificate_Generator):** live multi-tenant SaaS ([certifyai-app.vercel.app](https://certifyai-app.vercel.app)). An LLM agent designs certificate templates from natural language, gated by a 30-prompt eval harness in GitHub Actions CI; HMAC-signed QR verification; 91 pytest tests.
+- **[CertifyAI](https://github.com/Devansh-1007/certifyai):** live multi-tenant SaaS ([certifyai-app.vercel.app](https://certifyai-app.vercel.app)). An LLM agent designs certificate templates from natural language, gated by a 30-prompt eval harness in GitHub Actions CI; HMAC-signed QR verification; 91 pytest tests.
 - **[pwsh-setup](https://github.com/Devansh-1007/pwsh-setup):** portable PowerShell 7 and Windows Terminal dev setup with one idempotent installer.
 
 ## Stack
