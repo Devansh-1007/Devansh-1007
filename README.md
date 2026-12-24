@@ -1,5 +1,7 @@
 # Devansh Choudhary
 
+[![Backend systems in C# and SQL Server; AI services in Python. C#/.NET, ASP.NET Core, SQL Server, Python/FastAPI, LLM, RAG.](banner.png)](https://devansh-1007.github.io)
+
 Software engineer building backend systems in **C#, ASP.NET Core and SQL Server**, plus **Python/FastAPI** services. Since Aug 2025 at a B2B fintech product company: payments, bank integrations and reconciliation. B.Tech, IIT (BHU) Varanasi, 2025.
 
 [Portfolio](https://devansh-1007.github.io) · [LinkedIn](https://www.linkedin.com/in/devansh-choudhary1007)
